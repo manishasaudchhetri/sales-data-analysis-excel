@@ -23,4 +23,4 @@ Excel sales analysis with pivot tables, slicers and a dashboard
 ## Dashboard
 ![Dashboard](Dashboard2.png)
 
-**To explore the interactive version:** download the Excel file from this page and open it in Excel (the slicers work there).
+**Explore the interactive version:** [Download the Excel file](Sales_Data_Analysis.xlsx?raw=true) and open it in Excel (the slicers work there).
